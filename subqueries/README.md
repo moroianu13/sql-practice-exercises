@@ -1,0 +1,3 @@
+# Subqueries
+
+Exercises for subqueries.

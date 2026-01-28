@@ -1,0 +1,34 @@
+-- Remove all records
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
+-- TODO: write query here
